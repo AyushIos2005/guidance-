@@ -57,8 +57,8 @@ export default function Footer() {
 
         {/* Links */}
         <ul className="flex justify-center gap-x-8 gap-y-2 flex-wrap">
-          <li><a href="/TermandCond/index.htm" className="text-slate-300 hover:text-white text-base hover:underline">Terms of Service</a></li>
-          <li><a href="/TermandCond/Privary.htm" className="text-slate-300 hover:text-white text-base hover:underline">Privacy Policy</a></li>
+          <li><a href="/TermandCond/index.html" className="text-slate-300 hover:text-white text-base hover:underline">Terms of Service</a></li>
+          <li><a href="/TermandCond/Privary.html" className="text-slate-300 hover:text-white text-base hover:underline">Privacy Policy</a></li>
           {/* <li><a href="#" className="text-slate-300 hover:text-white text-base">Contact</a></li> */}
         </ul>
 
