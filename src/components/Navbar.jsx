@@ -1,12 +1,8 @@
 import React, { useState, useEffect } from "react";
-import { UserButton, useUser } from "@clerk/clerk-react";
-import { Link, useNavigate, useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 
 export default function Navbar() {
-  const { isSignedIn } = useUser();
-  const navigate = useNavigate();
   const location = useLocation();
-
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -21,13 +17,13 @@ export default function Navbar() {
     { name: "Home", path: "/" },
     { name: "Quiz", path: "/quiz" },
     { name: "Counselor", path: "/counselor" },
+    { name: "Testimonials", path: "/testimonials" },
   ];
 
   return (
     <>
       {/* NAVBAR */}
       <nav
-      
         className={`fixed top-0 left-0 w-full h-20 md:h-24 z-50 flex items-center justify-between
         px-4 md:px-10 lg:px-20 transition-all duration-300 backdrop-blur-lg
         ${
@@ -73,25 +69,6 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
-        </div>
-
-        {/* AUTH (DESKTOP) */}
-        <div className="hidden md:flex items-center gap-4">
-          {isSignedIn ? (
-            <UserButton afterSignOutUrl="/" />
-          ) : (
-            <Link
-              to="/sign-in"
-              className={`px-6 py-2 rounded-full font-semibold transition
-              ${
-                isScrolled
-                  ? "bg-slate-900 text-white"
-                  : "bg-white text-slate-900"
-              }`}
-            >
-              Sign In
-            </Link>
-          )}
         </div>
 
         {/* MOBILE MENU BUTTON */}
@@ -141,18 +118,6 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
-
-          {isSignedIn ? (
-            <UserButton afterSignOutUrl="/" />
-          ) : (
-            <Link
-              to="/sign-in"
-              onClick={() => setIsMenuOpen(false)}
-              className="block text-center p-4 bg-slate-900 text-white rounded-xl font-semibold"
-            >
-              Sign In
-            </Link>
-          )}
         </div>
       </div>
     </>

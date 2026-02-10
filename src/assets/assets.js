@@ -34,3 +34,191 @@ export const testimonials = [
   { name: "Payal Verma", handle: "@payal_student", image: "https://i.pravatar.cc/150?img=69", date: "Jun 29, 2025", text: "Future ka dar kam ho gaya." },
   { name: "Nitin Sharma", handle: "@nitin_path", image: "https://i.pravatar.cc/150?img=70", date: "Jun 30, 2025", text: "Beginner ke liye best experience." }
 ];
+
+
+
+// Top Indian Expert Counselors (40+ age)
+
+export const counselors = [
+  {
+    id: 1,
+    name: "Dr. Rajesh Sharma",
+    age: 45,
+    gender: "Male",
+    city: "New Delhi",
+    experience: "20+ Years",
+    specialization: "Science & Engineering Careers",
+    photo: "https://i.pravatar.cc/150?img=12",
+    rating: 5,
+    review: "Guided thousands of students towards science and technical careers."
+  },
+  {
+    id: 2,
+    name: "Mrs. Sunita Verma",
+    age: 42,
+    gender: "Female",
+    city: "Lucknow",
+    experience: "18+ Years",
+    specialization: "Arts & Humanities",
+    photo: "https://i.pravatar.cc/150?img=47",
+    rating: 5,
+    review: "Expert in helping students choose creative and arts-based careers."
+  },
+  {
+    id: 3,
+    name: "Dr. Anil Kumar",
+    age: 50,
+    gender: "Male",
+    city: "Patna",
+    experience: "25+ Years",
+    specialization: "Technical & Polytechnic Careers",
+    photo: "https://i.pravatar.cc/150?img=33",
+    rating: 5,
+    review: "Specialist in diploma, ITI, and engineering career planning."
+  },
+  {
+    id: 4,
+    name: "Mrs. Pooja Mehta",
+    age: 41,
+    gender: "Female",
+    city: "Mumbai",
+    experience: "15+ Years",
+    specialization: "Commerce & Finance",
+    photo: "https://i.pravatar.cc/150?img=45",
+    rating: 4,
+    review: "Guides students for CA, CS, Banking and Business careers."
+  },
+  {
+    id: 5,
+    name: "Dr. Sandeep Singh",
+    age: 48,
+    gender: "Male",
+    city: "Chandigarh",
+    experience: "22+ Years",
+    specialization: "Psychometric Testing",
+    photo: "https://i.pravatar.cc/150?img=15",
+    rating: 5,
+    review: "Expert in aptitude analysis and career assessment."
+  },
+  {
+    id: 6,
+    name: "Mrs. Kavita Iyer",
+    age: 44,
+    gender: "Female",
+    city: "Bangalore",
+    experience: "19+ Years",
+    specialization: "IT & Emerging Careers",
+    photo: "https://i.pravatar.cc/150?img=32",
+    rating: 5,
+    review: "Helps students explore modern technology career options."
+  },
+  {
+    id: 7,
+    name: "Mr. Amit Tiwari",
+    age: 46,
+    gender: "Male",
+    city: "Bhopal",
+    experience: "17+ Years",
+    specialization: "Government Job Guidance",
+    photo: "https://i.pravatar.cc/150?img=22",
+    rating: 4,
+    review: "Guides students towards SSC, Railway and defense careers."
+  },
+  {
+    id: 8,
+    name: "Mrs. Neelam Gupta",
+    age: 43,
+    gender: "Female",
+    city: "Jaipur",
+    experience: "16+ Years",
+    specialization: "School & Academic Planning",
+    photo: "https://i.pravatar.cc/150?img=28",
+    rating: 5,
+    review: "Helps students choose the right stream after 10th."
+  },
+  {
+    id: 9,
+    name: "Dr. Prakash Nair",
+    age: 52,
+    gender: "Male",
+    city: "Kochi",
+    experience: "27+ Years",
+    specialization: "Medical & Paramedical Careers",
+    photo: "https://i.pravatar.cc/150?img=18",
+    rating: 5,
+    review: "Expert in medical entrance and healthcare career paths."
+  },
+  {
+    id: 10,
+    name: "Mrs. Ritu Saxena",
+    age: 41,
+    gender: "Female",
+    city: "Noida",
+    experience: "14+ Years",
+    specialization: "Career Planning for Beginners",
+    photo: "https://i.pravatar.cc/150?img=48",
+    rating: 4,
+    review: "Special focus on first-generation learners."
+  },
+  {
+    id: 11,
+    name: "Mr. Harish Patel",
+    age: 47,
+    gender: "Male",
+    city: "Ahmedabad",
+    experience: "21+ Years",
+    specialization: "Business & Entrepreneurship",
+    photo: "https://i.pravatar.cc/150?img=11",
+    rating: 5,
+    review: "Guides students interested in business and startups."
+  },
+  {
+    id: 12,
+    name: "Mrs. Lata Mishra",
+    age: 49,
+    gender: "Female",
+    city: "Varanasi",
+    experience: "23+ Years",
+    specialization: "Arts & Teaching Careers",
+    photo: "https://i.pravatar.cc/150?img=40",
+    rating: 5,
+    review: "Expert in teaching and education career guidance."
+  },
+  {
+    id: 13,
+    name: "Dr. Vivek Reddy",
+    age: 46,
+    gender: "Male",
+    city: "Hyderabad",
+    experience: "18+ Years",
+    specialization: "Engineering & Technology",
+    photo: "https://i.pravatar.cc/150?img=36",
+    rating: 5,
+    review: "Helps students choose future-ready technical careers."
+  },
+  {
+    id: 14,
+    name: "Mrs. Shalini Kapoor",
+    age: 42,
+    gender: "Female",
+    city: "Delhi",
+    experience: "15+ Years",
+    specialization: "Commerce & Management",
+    photo: "https://i.pravatar.cc/150?img=29",
+    rating: 4,
+    review: "Specialist in commerce and management streams."
+  },
+  {
+    id: 15,
+    name: "Mr. Arvind Yadav",
+    age: 51,
+    gender: "Male",
+    city: "Kanpur",
+    experience: "26+ Years",
+    specialization: "ITI & Skill-Based Careers",
+    photo: "https://i.pravatar.cc/150?img=24",
+    rating: 5,
+    review: "Expert in vocational and skill development career paths."
+  }
+];
+
